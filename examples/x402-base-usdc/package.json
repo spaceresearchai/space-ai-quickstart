@@ -1,0 +1,10 @@
+{
+  "name": "space-ai-x402-example",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Call Space AI (/api/v1/rerank, /api/v1/decisions, /api/v1/audit) paying 0.002 USDC on Base via x402.",
+  "dependencies": {
+    "viem": "^2.23.0",
+    "x402-fetch": "^0.6.0"
+  }
+}
